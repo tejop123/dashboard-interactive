@@ -1,46 +1,87 @@
-# Interactive Data Dashboard
+# Interactive Dashboard
 
-**Project:** interactive-dashboard  
-**Tech:** Python, Pandas, Plotly, ipywidgets, ipyvuetify, Voila
+A Python-based interactive dashboard built using Jupyter Notebook. This project allows users to explore and visualize data interactively through an intuitive interface with widgets and charts.
 
-## Setup (VS Code)
+## Live Demo
+Run the dashboard locally using [Voila](https://voila.readthedocs.io/en/stable/).
 
-1. Create and activate a virtual environment (recommended):
-   ```bash
-   python -m venv .venv
-   source .venv/bin/activate      # macOS / Linux
-   .\.venv\Scripts\activate    # Windows (PowerShell)
-   ```
+## Features
+- Interactive widgets to filter and explore data
+- Real-time visualizations with charts and tables
+- Easy-to-use interface for non-technical users
+- Supports CSV data input for testing and demonstration
 
-2. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
+## Project Structure
+interactive-dashboard/
+├── dashboard.ipynb # Main Jupyter Notebook
+├── requirements.txt # Python dependencies
+├── sample_data.csv # Sample dataset
+└── README.md # Project documentation
 
-3. Enable Jupyter widgets (if needed):
-   ```bash
-   jupyter nbextension enable --py widgetsnbextension
-   jupyter nbextension enable --py --sys-prefix ipyvuetify
-   ```
+bash
+Copy code
 
-4. Open `dashboard.ipynb` in VS Code (Command Palette: "Jupyter: Open Notebook").
+## Installation
 
-5. Run cells to use the dashboard.  
-   The notebook contains:
-   - CSV upload (or use `sample_data.csv`)
-   - Dynamic filters (dropdowns, sliders, checkboxes)
-   - Plotly interactive charts
-   - Theme toggle (Light / Dark)
+1. Clone the repository:
+```bash
+git clone https://github.com/tejop123/dashboard-interactive.git
+cd dashboard-interactive
+Install dependencies:
 
-6. Optional: serve as a standalone web app using Voila:
-   ```bash
-   voila dashboard.ipynb
-   ```
+bash
+Copy code
+py -m pip install -r requirements.txt
+Install Voila (if not already installed):
 
-## Files
-- `dashboard.ipynb` - main interactive notebook
-- `sample_data.csv` - sample dataset
-- `requirements.txt` - Python dependencies
-- `assets/` - optional assets
+bash
+Copy code
+py -m pip install voila
+Running the Dashboard
+bash
+Copy code
+py -m voila dashboard.ipynb
+Opens the interactive dashboard in your default browser.
 
-Enjoy! 🚀
+Use widgets to filter and explore data in real-time.
+
+Dependencies
+Python 3.13+
+
+Pandas
+
+NumPy
+
+Matplotlib / Seaborn (for visualizations)
+
+Voila
+
+Jupyter Notebook
+
+Example Usage
+Load the sample CSV data (sample_data.csv).
+
+Use dropdowns or sliders to filter data.
+
+Visualizations update automatically based on selected filters.
+
+Contributing
+Fork the repository.
+
+Create a new branch: git checkout -b feature-name
+
+Make your changes and commit: git commit -m "Description of changes"
+
+Push to your branch: git push origin feature-name
+
+Open a Pull Request.
+
+License
+This project is licensed under the MIT License.
+
+Acknowledgements
+Voila for interactive dashboard rendering
+
+Jupyter for notebook support
+
+Open-source Python libraries (Pandas, NumPy, Matplotlib, Seaborn)
